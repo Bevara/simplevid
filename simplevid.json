@@ -1,0 +1,52 @@
+{
+    "name": "simplevid",
+    "version": "1.0.0",
+    "description": "Cinepak, Microsoft Video 1, Microsoft RLE, QuickTime Animation, Video and Graphics decoder",
+    "filters": [
+        "simplevid"
+    ],
+    "help": "This filter decodes the video of 1990s AVI and QuickTime files: Cinepak, Microsoft Video 1, Microsoft RLE, and QuickTime Animation (RLE), Video (RPZA) and Graphics (SMC).",
+    "support": [
+        "video"
+    ],
+    "sources": "https://github.com/Bevara/simplevid",
+    "filter_source": {
+        "simplevid": "dec_simplevid.c"
+    },
+    "Format": [
+        "Cinepak",
+        "Microsoft Video 1",
+        "Microsoft RLE",
+        "QuickTime Animation",
+        "Apple Video (RPZA)",
+        "Apple Graphics (SMC)"
+    ],
+    "using": [
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9"
+    ],
+    "runtime": {
+        "simplevid": {
+            "outputs": [
+                {
+                    "property": "GF_PROP_PID_PIXFMT",
+                    "format": [
+                        "GF_PIXEL_RGB"
+                    ]
+                }
+            ]
+        }
+    },
+    "patents": {
+        "status": "expired",
+        "note": "codecs published 1990-1993",
+        "checked": "2026-12-16"
+    }
+}
